@@ -191,3 +191,19 @@ docs/devdocs.md
 # =============================================================================
 .mcpregistry_github_token
 .mcpregistry_registry_token
+level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+downloads/
+lib/
+lib64/
+MANIFEST
+.node_repl_history
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/

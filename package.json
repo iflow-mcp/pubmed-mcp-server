@@ -1,5 +1,5 @@
 {
-  "name": "@cyanheads/pubmed-mcp-server",
+  "name": "@iflow-mcp/pubmed-mcp-server",
   "version": "1.4.4",
   "description": "Production-ready PubMed Model Context Protocol (MCP) server that empowers AI agents and research tools with comprehensive access to PubMed's article database. Enables advanced, automated LLM workflows for searching, retrieving, analyzing, and visualizing biomedical and scientific literature via NCBI E-utilities.",
   "mcpName": "io.github.cyanheads/pubmed-mcp-server",
